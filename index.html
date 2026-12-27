@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coin Jar: what can I spend today?</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Coin Jar</h1>
+  <p>You can spend today</p>
+  <strong id="today" aria-live="polite"></strong>
+  <p id="left"></p>
+  <canvas id="jar" width="400" height="360" role="img" aria-label="Jar of coins showing money left this month"></canvas>
+  <div class="row">
+    <label>Money for this month <input id="budget" type="number" min="0" inputmode="decimal"></label>
+    <label>Currency <select id="currency"><option>₹</option><option>$</option><option>€</option><option>£</option></select></label>
+  </div>
+  <div class="row">
+    <input id="what" placeholder="What was it?" aria-label="What was it?">
+    <input id="amount" type="number" min="0" inputmode="decimal" placeholder="Amount" aria-label="Amount">
+    <button id="add">Add spending</button>
+  </div>
+  <ul id="list"></ul>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
